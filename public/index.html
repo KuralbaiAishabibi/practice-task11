@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Database Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📦 Product Database</h1>
+        <p>Enter product information and store it in MongoDB</p>
+    </header>
+
+    <!-- INPUT AREA -->
+    <section class="card">
+        <h2>Add a Product</h2>
+
+        <label>Product Name</label>
+        <input id="name" type="text" placeholder="e.g. Laptop">
+
+        <label>Price</label>
+        <input id="price" type="number" placeholder="e.g. 800">
+
+        <label>Category</label>
+        <input id="category" type="text" placeholder="e.g. Electronics">
+
+        <button onclick="addProduct()">Save Product</button>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- DISPLAY AREA -->
+    <section class="card">
+        <h2>Stored Products</h2>
+        <button onclick="loadProducts()">Load Products</button>
+
+        <div id="products"></div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
